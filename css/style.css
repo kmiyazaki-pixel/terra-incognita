@@ -1,0 +1,15 @@
+/* style.css — 全画面キャンバス */
+html, body {
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background: #0a0c14;
+  height: 100%;
+}
+
+#game {
+  display: block;
+  width: 100vw;
+  height: 100vh;
+  cursor: crosshair;
+}
